@@ -114,10 +114,11 @@ in
     ];
   };
 
-  systemd.services.income-nvidia-exporter = {
-    wantedBy = [ "multi-user.target" ];
-    serviceConfig.ExecStart = "${pkgs.prometheus-nvidia-gpu-exporter}/bin/prometheus-nvidia-gpu-exporter --web.listen-address=127.0.0.1:9835";
-  };
+systemd.services.income-nvidia-exporter = {
+  wantedBy = [ "multi-user.target" ];
+  serviceConfig.ExecStart =
+    "${lib.getExe pkgs.prometheus-nvidia-gpu-exporter} --web.listen-address=127.0.0.1:9835";
+};
 
   systemd.services.income-json-exporter = {
     wantedBy = [ "multi-user.target" ];

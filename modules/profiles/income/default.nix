@@ -279,7 +279,6 @@ in
     partOf = [ "income-max.target" "income-light.target" "income-burst.target" ];
     bindsTo = [ "income-max.target" "income-light.target" "income-burst.target" ];
     serviceConfig = {
-      TimeoutStopSec = "120s";
       KillSignal = "SIGTERM";
       ExecStartPost = pkgs.writeShellScript "pin-nosana" ''
         set -euo pipefail
