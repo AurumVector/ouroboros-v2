@@ -25,7 +25,7 @@
     # luksSamsungData = "REPLACE_ME-LUKS-SAMSUNG-UUID";
 
     # HDD 2TB — cold storage, XFS, mounted nofail
-    hddStorage = "6327bc84-3235-4d7e-9842-371319b27765";
+    hddStorage = "5126b8c1-ba66-4974-8453-d50e624e9a62";
   };
 
   byId = {
